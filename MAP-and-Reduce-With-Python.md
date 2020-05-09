@@ -91,6 +91,10 @@ if current_word == word:
 * create a directory in hadoop file system  with command :
 
         ` hadoop fs -mkdir /input`
+* start Hadoop services : 
+
+         start-all.sh
+
 * put the file  in hadoop filesytem with the commande:
 
         `hdfs dfs -put fil.txt /input`
@@ -101,8 +105,20 @@ if current_word == word:
 
      hadoop jar  /usr/local/hadoop/share/hadoop/tools/lib/hadoop-streaming-3.2.1.jar -mapper mapper.py -reducer reducer.py 
     -input /country/* -output /py_outpux
-   
+  * varify the result with : 
 
+    hdfs dfs -ls / 
+* you should find the `py_outpux` created 
+* show the content of py_outpux : 
+     
+   hdfs dfs -ls /py_outpux
+
+* you should find two fils : _/py_outpux/part-00000_ and _/py_outpux/_SUCCESS_ in witch the result is stocked 
+* show result with the command : 
+   
+      hdfs dfs -cat /py_outpux/_SUCCESS
+
+   
 ***
 Note if you Have any problem with the jar file hadoop-streaming-** : locate it with this command 
 
