@@ -1,5 +1,6 @@
 ##  1. Create Mapper script
  `$ nano mapper.py`
+
 **> Add the following code**
 ```
 #!/usr/bin/python3
@@ -37,7 +38,7 @@ for line in sys.stdin:
 
 
 ##  2. Create Reducer script 
-    `nano reducer.py ` 
+     nano reducer.py 
 **> Add the following code**
 ```
 #!/usr/bin/python3
@@ -73,6 +74,10 @@ for line in sys.stdin:
 if current_word == word:
     print ('%s\t%s' % (current_word, current_count))
 ```
+**> Make the file executable**
+    
+     chmod +x reducer.py
+
 ###  Test your script
 * > exemple 
 
