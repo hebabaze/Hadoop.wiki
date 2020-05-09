@@ -90,28 +90,28 @@ if current_word == word:
 * create a texte file (fil.txt for exemple) with some texte. 
 * create a directory in hadoop file system  with command :
 
-        ` hadoop fs -mkdir /input`
+        ` hadoop fs -mkdir /py_input`
 * start Hadoop services : 
 
          start-all.sh
 
 * put the file  in hadoop filesytem with the commande:
 
-        `hdfs dfs -put fil.txt /input`
+        `hdfs dfs -put fil.txt /py_input`
 
 
 ### Run the MapReduce job
  **_in one Commande line execute this Command_**
 
      hadoop jar  /usr/local/hadoop/share/hadoop/tools/lib/hadoop-streaming-3.2.1.jar -mapper mapper.py -reducer reducer.py 
-    -input /country/* -output /py_outpux
+    -input /py_input/* -output /py_outpux
   * varify the result with : 
 
     hdfs dfs -ls / 
 * you should find the `py_outpux` created 
 * show the content of py_outpux : 
      
-   hdfs dfs -ls /py_outpux
+   `hdfs dfs -ls /py_outpux`
 
 * you should find two fils : _/py_outpux/part-00000_ and _/py_outpux/_SUCCESS_ in witch the result is stocked 
 * show result with the command : 
