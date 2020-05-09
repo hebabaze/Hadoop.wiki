@@ -106,7 +106,7 @@ if current_word == word:
 
 
 ### Run the MapReduce job
- **_in one Commande line execute this Command_**
+ **_in one line execute this Command_**
 
      hadoop jar  /usr/local/hadoop/share/hadoop/tools/lib/hadoop-streaming-3.2.1.jar -mapper mapper.py -reducer reducer.py 
     -input /py_input/* -output /py_outpux
