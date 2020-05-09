@@ -106,7 +106,7 @@ if current_word == word:
 ***
 Note if you Have any problem with the jar file hadoop-streaming-** : locate it with this command 
 
-   sudo find / -name "hadoop-streaming-*"
+   `sudo find / -name "hadoop-streaming-*"`
 
 
  
