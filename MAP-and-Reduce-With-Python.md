@@ -102,7 +102,7 @@ if current_word == word:
 
 * put the file  in hadoop filesytem with the commande:
 
-        `hdfs dfs -put fil.txt /py_input`
+        hdfs dfs -put fil.txt /py_input
 
 
 ### Run the MapReduce job
