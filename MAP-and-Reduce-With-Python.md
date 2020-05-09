@@ -95,7 +95,7 @@ if current_word == word:
 * create a texte file (fil.txt for exemple) with some texte. 
 * create a directory in hadoop file system  with command :
 
-        ` hadoop fs -mkdir /py_input`
+         hadoop fs -mkdir /py_input
 * start Hadoop services : 
 
          start-all.sh
