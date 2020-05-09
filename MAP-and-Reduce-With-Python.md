@@ -1,4 +1,4 @@
-##  Create Mapper script
+##  1. Create Mapper script
  `$ nano mapper.py`
 **> Add the following code**
 ```
@@ -36,7 +36,7 @@ for line in sys.stdin:
         Maroc    1 
 
 
-##  Create Reducer script 
+##  2. Create Reducer script 
     `nano reducer.py ` 
 **> Add the following code**
 ```
@@ -73,5 +73,27 @@ for line in sys.stdin:
 if current_word == word:
     print ('%s\t%s' % (current_word, current_count))
 ```
+###  Test your script
+* > exemple 
+
+    `echo "Maroc Algerie Tunisie algerie Maroc Algerie" |  ./mapper.py | sort -k1,1 |./reducer.py`
+* > Result Should be Like 
+```
+     algerie 1
+     Algerie 1
+     Maroc   2
+     Tunisie 1
+```
+
+## 3. Execute  the Python Code on Hadoop :
+
+* create a texte file (fil.txt for exemple) with some texte. 
+* create a directory in hadoop file system  with command :
+        ` hadoop fs -mkdir /input`
+* put the file  in hadoop filesytem with the commande:
+        `hdfs dfs -put fil.txt /input`
 
 
+
+
+ 
