@@ -89,11 +89,24 @@ if current_word == word:
 
 * create a texte file (fil.txt for exemple) with some texte. 
 * create a directory in hadoop file system  with command :
+
         ` hadoop fs -mkdir /input`
 * put the file  in hadoop filesytem with the commande:
+
         `hdfs dfs -put fil.txt /input`
 
 
+### Run the MapReduce job
+ **_in one Commande line execute this Command_**
+
+     hadoop jar  /usr/local/hadoop/share/hadoop/tools/lib/hadoop-streaming-3.2.1.jar -mapper mapper.py -reducer reducer.py 
+    -input /country/* -output /py_outpux
+   
+
+***
+Note if you Have any problem with the jar file hadoop-streaming-** : locate it with this command 
+
+   sudo find / -name "hadoop-streaming-*"
 
 
  
