@@ -1,6 +1,6 @@
 ## Démarrer les containers d'Apache Spark
 
-Pour démarrer Spark :Je dois être  dans le même répertoire que **docker-compose.yml**, et je vais lancer lancer le docker-compose pour pui dire, prends ce qu'il y a dans le yml et crée moi les containers qui sont indiqués avec la commande suivante : 
+Pour démarrer Spark ,je dois être  dans le même répertoire que **docker-compose.yml**, et je vais lancer lancer le docker-compose pour pui dire, prends ce qu'il y a dans le yml et crée moi les containers qui sont indiqués avec la commande suivante : 
     
     sudo docker-compose up
 
@@ -13,3 +13,14 @@ Dans le reste de log ,On voit que le serveur a démarré ici et que le worker en
 * si il vous affiche un message d'erreur que le docker service est masqué ,veuillez exécuter la commande suivate :
     
    `sudo systemctl unmask docker.service`
+
+ Donc, ensuite, on démarrer notre environnement. je vais ouvrir une nouvelle session, de façon à pouvoir conserver mes containers de cœurs démarrés et puis travailler sur une autre session(termminal). 
+
+
+
+
+
+
+
+
+
