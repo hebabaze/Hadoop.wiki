@@ -1,7 +1,11 @@
 ## Démarrer les containers d'Apache Spark
 
-Je dois être  dans le même répertoire que **docker-compose.yml**, et je vais lancer lancer le docker-compose pour lui dire, prends ce qu'il y a dans le yml et crée moi les containers qui sont indiqués avec la commande suivante : 
+Pour démarrer Spark :Je dois être  dans le même répertoire que **docker-compose.yml**, et je vais lancer lancer le docker-compose pour pui dire, prends ce qu'il y a dans le yml et crée moi les containers qui sont indiqués avec la commande suivante : 
     
     sudo docker-compose up
-    
-![](https://github.com/hebabaze/Hadoop/blob/master/block/docker-compos%20up.PNG)
+
+![](https://github.com/hebabaze/pic/blob/master/docker-compose%20up.PNG)
+
+Dans le reste de log ,On voit que le serveur a démarré ici et que le worker ensuite a démarré. Il s'est connecté au master.  les deux dernières informations qui sont les plus importantes. Le master qui annonce, j'ai enregistré un worker avec deux cœurs et un Giga de RAM. Et le worker dit, moi, j'ai été enregistré par le master.
+
+![](https://github.com/hebabaze/pic/blob/master/docker-compose%20up%20R%C3%A9sult%20.%20PNG.PNG)
