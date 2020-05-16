@@ -36,6 +36,16 @@
 
     `   apt-get install docker-compose `
 
+***
+
+## Installation de l'image Spark 
+1.  Récupérer l'image avec la commande docker pull à partir de dépôts de Docker :
+
+    `   sudo docker pull gettyimages/spark`
+2.  Importer le fichier de configuration de docker composer 
+>  Que fait ce yml ? Il indique qu'il faut lancer deux containers. Un container nommé master, un container nommé worker. Deux containers qui sont en fait des instances de la même image si vous voulez. En exposant un certain nombre de ports, 
+
+    `git clone https://github.com/gettyimages/docker-spark.git`
 
 
 
