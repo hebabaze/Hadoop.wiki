@@ -9,3 +9,7 @@ Pour démarrer Spark :Je dois être  dans le même répertoire que **docker-comp
 Dans le reste de log ,On voit que le serveur a démarré ici et que le worker ensuite a démarré. Il s'est connecté au master.  les deux dernières informations qui sont les plus importantes. Le master qui annonce, j'ai enregistré un worker avec deux cœurs et un Giga de RAM. Et le worker dit, moi, j'ai été enregistré par le master.
 
 ![](https://github.com/hebabaze/pic/blob/master/docker-compose%20up%20R%C3%A9sult%20.%20PNG.PNG)
+
+* si il vous affiche un message d'erreur que le docker service est masqué ,veuillez exécuter la commande suivate :
+    
+   `sudo systemctl unmask docker.service`
