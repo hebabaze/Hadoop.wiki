@@ -14,7 +14,7 @@ Dans le reste de log ,On voit que le serveur a démarré ici et que le worker en
     
    `sudo systemctl unmask docker.service`
 
- Donc, ensuite, on démarrer notre environnement. je vais ouvrir une nouvelle session, de façon à pouvoir conserver mes containers de cœurs démarrés et puis travailler sur une autre session(termminal). 
+ Donc, ensuite, je vais ouvrir une nouvelle session, de façon à pouvoir conserver mes containers de cœurs démarrés et puis travailler sur une autre session(termminal). 
 
 
 
