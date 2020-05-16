@@ -19,7 +19,7 @@
 3. Ensuite j'ai fait un sudo-apt-get-update pour mettre à jour la liste de ces dépôts:
 
     `sudo apt-get update`
-4. installation de service docker:
+4. installation de service docker engine et containerd:
    
    `sudo apt-get install docker-ce docker-ce-cli containerd.io`
 
