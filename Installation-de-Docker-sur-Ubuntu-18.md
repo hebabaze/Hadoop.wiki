@@ -8,7 +8,7 @@
    
        `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add –`
  
-* Pour vérifier monsignature : 
+* Pour vérifier ma signature : 
 
      `sudo apt-key fingerprint 0EBFCD88`
 
