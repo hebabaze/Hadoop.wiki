@@ -13,11 +13,20 @@ Pour créer un RDD en utilisant **sc** (SparkContext) et une méthode de lecture
 
     mrdd=sc.textFile("/tmp/data/pg.txt")
 
-![](https://github.com/hebabaze/pic/blob/master/rdd0.PNG)
+    ![](https://github.com/hebabaze/pic/blob/master/rdd0.PNG)
 
 ### Appliquer des transformations au RDDs
 
 **la transformation** est l'appel d'une méthode sur le RDD pour le stocker dans une autre variable, dans une autre instance de RDD et on a un autre type de méthode de type **action**
-lorsqu'on appliquer une transformation rien ne passe t-il Spark fonctionne en mode lazy "traitement paresseux"
-**exemple **: application d'une transformation 
-![](https://github.com/hebabaze/pic/blob/master/rdd1.PNG)
+lorsqu'on appliquer une transformation rien ne passe t-il Spark fonctionne en mode lazy "traitement paresseux" .
+
+**Exemple** : application d'une transformation (fonction distinct qui évite les doublons)
+
+    mrdc=mrdd.distinct()
+la fonction a créé un nouveau RDD
+
+    ![](https://github.com/hebabaze/pic/blob/master/rdd1.PNG)
+
+**Exemple** : application d'une action
+   
+    mrdc.count()
