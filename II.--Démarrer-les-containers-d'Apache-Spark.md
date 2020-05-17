@@ -1,6 +1,6 @@
 ## Démarrer les containers d'Apache Spark
 
-1. Pour démarrer Spark ,je dois être  dans le même répertoire que **docker-compose.yml**, et je vais lancer lancer le docker-compose pour pui dire, prends ce qu'il y a dans le yml et crée moi les containers qui sont indiqués avec la commande suivante : 
+1. Pour démarrer Spark ,je dois être  dans le même répertoire que **docker-compose.yml**, et je vais lancer lancer le docker-compose pour lui dire, prends ce qu'il y a dans le yml et crée moi les containers qui sont indiqués avec la commande suivante : 
     
     sudo docker-compose up
 
