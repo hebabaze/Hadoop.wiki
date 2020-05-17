@@ -51,3 +51,17 @@ Note : dans le cas des transformation Spark il garde en mémoire tout l'historiq
     ```
     spark-shell
     ```
+puis j'ai créer un RDD sous scala le paramétre val indique la creation d'un nouveau variable en scala 
+
+ ![](https://github.com/hebabaze/pic/blob/master/scala-rdd.PNG)
+
+2. lancer l'interface web :
+ au cours de  lancement de spark-shell je remarque que l'interface web est accessible à partir de http://localhost:4040
+ mais pour s’accéder à partir de ma machine réel je dois vérifier l'adresse IP de mon container pour cela soit avec 
+ `ip a` ou `ipconfig` ou `cat /etc/hosts` .. 
+ensuite je tape dans le navigateur l'adresse suivante : 172.18.0.2:4040
+  ![](https://github.com/hebabaze/pic/blob/master/scala%20web%201.PNG)
+
+je peux aussi visualiser les jobs (actions je crois ) à partir de cette interface
+
+  ![](https://github.com/hebabaze/pic/blob/master/scala%20web%202.PNG)
