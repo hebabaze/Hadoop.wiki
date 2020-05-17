@@ -37,10 +37,17 @@ Note : dans le cas des transformation Spark il garde en mémoire tout l'historiq
 1. garder un RDD em mémoire :
    
    `mrdc.cache()`
-maintenant si j'applique une action Spark ne sera pas besoin de régénérer la transformation de RDD
+
+ Aprés cette commande si j'applique une action sur RDD : mrdc , Spark ne sera pas besoin de régénérer la transformation de RDD
 ## Appliquer des Actions sur un RDD
 * récupérer les données(afficher le contenu) : 
     mrdc.collect()
-* Autre action :
+* Autre actions :
 
   ![](https://github.com/hebabaze/pic/blob/master/rdd2.PNG)
+## Lancer spark-shell , un interprétateur scala : 
+1. à partir de la ligne de commande : 
+    
+    ```
+    spark-shell
+    ```
