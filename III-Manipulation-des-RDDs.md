@@ -62,6 +62,6 @@ puis j'ai créer un RDD sous scala le paramétre val indique la creation d'un no
 ensuite je tape dans le navigateur l'adresse suivante : 172.18.0.2:4040
   ![](https://github.com/hebabaze/pic/blob/master/scala%20web%201.PNG)
 
-je peux aussi visualiser les jobs à partir de cette interface ,l'historique le performance de ces actions
+je peux aussi visualiser les jobs à partir de cette interface ,l'historique le performance de ces actions aussi avoir des informations sur les executor: master et worker
 
   ![](https://github.com/hebabaze/pic/blob/master/scala%20web%202.PNG)
