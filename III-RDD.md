@@ -1,4 +1,4 @@
-## création d'un RDD
+## Création d'un RDD
 * Dans le container Master j'ai placé un fichier text (un peu volumineux) pour que je puisse l'utiliser 
 * J'ai procéder par  mettre le fichier dans le dossier data de la machine réel dans le même emplacement avec le fichier de config**.yml .
 * Je lance le containe-compose  et j’accède au interprétateur python :
