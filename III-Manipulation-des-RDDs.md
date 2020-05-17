@@ -45,6 +45,11 @@ Note : dans le cas des transformation Spark il garde en mémoire tout l'historiq
 * Autre actions :
 
   ![](https://github.com/hebabaze/pic/blob/master/rdd2.PNG)
+*Autre Transformation de type opération relationnelle :
+  mrdc.union(mrdd).count()
+  mrdc.intersection(mrdd).count
+  mrdd.subtract(mrdc).count
+  
 ## Lancer spark-shell , un interprétateur scala : 
 1. à partir de la ligne de commande : 
     
