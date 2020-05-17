@@ -29,10 +29,8 @@
       `./pyspark`
 dans interprétateur de commande :
 * spark : pour ouvrir une session spark 
-* sc :qui est une SparkContext
-
-
-
+* sc :qui est une SparkContext qu'on peut utiliser pour créer des objets
+Note : selon le fichier docker-compose.yml dans le même répertoire que lui , il y a un répertoire nommé data qui est monté sur le master et le worker dans le point /tmp/data
 
 
 
