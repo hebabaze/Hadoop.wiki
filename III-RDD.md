@@ -1,7 +1,7 @@
 ## création d'un RDD
 * Dans le container Master j'ai placé un fichier text (un peu volumineux) pour que je puisse l'utiliser 
-* j'ai procéder par  mettre le fichier dans le dossier data de la machine réel dans le même emplacement avec le fichier de config**.yml .
-* je lance le containe-compose  et j’accède au interprétateur python :
+* J'ai procéder par  mettre le fichier dans le dossier data de la machine réel dans le même emplacement avec le fichier de config**.yml .
+* Je lance le containe-compose  et j’accède au interprétateur python :
 ### Lancer Le Container Master 
 ```
     sudo docker-compose up
