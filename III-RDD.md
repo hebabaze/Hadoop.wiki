@@ -37,3 +37,4 @@ Note : dans le cas des transformation Spark il garde en mémoire tout l'historiq
    
    `mrdc.cache()`
 maintenant si j'applique une action Spark ne sera pas besoin de régénérer la transformation de RDD
+## Appliquer des Actions sur un RDD
