@@ -34,4 +34,4 @@ Note : dans le cas des transformation Spark il garde en mémoire tout l'historiq
 ### sauvagarder un RDD :Persistance 
 1. garder un RDD em mémoire :
    
-   mrdc.cache()
+   `mrdc.cache()`
