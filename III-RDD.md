@@ -31,7 +31,9 @@ la fonction a créé un nouveau RDD
    
     mrdc.count()
 Note : dans le cas des transformation Spark il garde en mémoire tout l'historique des transformations, et c'est au moment où je veux vraiment un résultat, c'est-à-dire une action qui produit un résultat, comme count. La transformation ne se produire physiquement que lorsque je demande une action . 
+
 ### sauvagarder un RDD :Persistance 
 1. garder un RDD em mémoire :
    
    `mrdc.cache()`
+maintenant si j'applique une action Spark ne sera pas besoin de régénérer la transformation de RDD
