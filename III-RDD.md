@@ -39,3 +39,8 @@ Note : dans le cas des transformation Spark il garde en mémoire tout l'historiq
    `mrdc.cache()`
 maintenant si j'applique une action Spark ne sera pas besoin de régénérer la transformation de RDD
 ## Appliquer des Actions sur un RDD
+* récupérer les données(afficher le contenu) : 
+    mrdc.collect()
+* Autre action :
+
+  ![](https://github.com/hebabaze/pic/blob/master/rdd2.PNG)
