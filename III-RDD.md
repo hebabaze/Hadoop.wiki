@@ -13,7 +13,7 @@ Pour créer un RDD en utilisant **sc** (SparkContext) et une méthode de lecture
 
     mrdd=sc.textFile("/tmp/data/pg.txt")
 
-    ![](https://github.com/hebabaze/pic/blob/master/rdd0.PNG)
+  ![](https://github.com/hebabaze/pic/blob/master/rdd0.PNG)
 
 ### Appliquer des transformations au RDDs
 
@@ -25,8 +25,13 @@ lorsqu'on appliquer une transformation rien ne passe t-il Spark fonctionne en mo
     mrdc=mrdd.distinct()
 la fonction a créé un nouveau RDD
 
-    ![](https://github.com/hebabaze/pic/blob/master/rdd1.PNG)
+   ![](https://github.com/hebabaze/pic/blob/master/rdd1.PNG)
 
-**Exemple** : application d'une action
+**Exemple** : application d'une action,Fonction count()
    
     mrdc.count()
+Note : dans le cas des transformation Spark il garde en mémoire tout l'historique des transformations, et c'est au moment où je veux vraiment un résultat, c'est-à-dire une action qui produit un résultat, comme count. La transformation ne se produire physiquement que lorsque je demande une action . 
+### sauvagarder un RDD :Persistance 
+1. garder un RDD em mémoire :
+   
+   mrdc.cache()
