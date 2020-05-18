@@ -31,4 +31,3 @@ si on applique la foncttion split sur chaque Ligne de RDD on aura une table de d
 Pour connaitre le nombre de mots :    **`tr.flatMap(lambda line:line.split()).count()`**
 Aussi , nombre de mots distincts :    **`tr.flatMap(lambda line:line.split()).distinct().count()`**   
      
-     
