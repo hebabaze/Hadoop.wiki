@@ -22,3 +22,13 @@ on peut combiner les deux étapes dernieres en une seule instruction :
    tr.map(lambda x:len(x)).reduce(lambda a,b:a+b) 
   ```
 ![](https://github.com/hebabaze/pic/blob/master/mpredc0.PNG)
+
+### Transformation flatMap:
+si on applique la foncttion split sur chaque Ligne de RDD on aura une table de deux dimension mais ,Grâce au FlatMap, je vais aplatir ces deux dimensions en une seule. Je vais me retrouver avec un RDD un seul RDD qui va contenir les mots. On a pris la deuxième dimension du tableau et puis on en a fait un tableau complet.
+
+    `tr.flatMap(lambda line:line.split())`
+    `tr.flatMap(lambda line:line.split()).take(5)`
+Pour connaitre le nombre de mots :    **`tr.flatMap(lambda line:line.split()).count()`**
+Aussi , nombre de mots distincts :    **`tr.flatMap(lambda line:line.split()).distinct().count()`**   
+     
+     
