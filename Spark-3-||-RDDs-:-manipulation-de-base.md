@@ -56,9 +56,12 @@ Note : dans le cas des transformation Spark il garde en mémoire tout l'historiq
     ```
     spark-shell
     ```
-puis j'ai créer un RDD sous scala le paramétre val indique la creation d'un nouveau variable en scala 
+* Pour créer un RDD sous scala le paramétre val indique la creation d'un nouveau variable en scala 
 
  ![](https://github.com/hebabaze/pic/blob/master/scala-rdd.PNG)
+* Pour quitter interprétateur scala :
+
+  `:quit `
 
 2. lancer l'interface web :
  au cours de  lancement de spark-shell je remarque que l'interface web est accessible à partir de http://localhost:4040
