@@ -93,9 +93,10 @@ if current_word == word:
 ## 3. Execute  the Python Code on Hadoop :
 
 * create a texte file (fil.txt for exemple) with some texte. 
-* create a directory in hadoop file system  with command :
+* create input and output directorys in hadoop filesystem  with command :
 
          hadoop fs -mkdir /py_input
+         hadoop fd -mkdir /py_outpux
 * start Hadoop services : 
 
          start-all.sh
