@@ -36,7 +36,7 @@
 
     `sudo docker run hello-world`
 
-![](https://github.com/hebabaze/pic/blob/master/dock.PNG)
+    ![](https://github.com/hebabaze/pic/blob/master/dock.PNG)
 
 8.  Installer **docker-composer** qui est un système basé sur des script qui permet de lancer, grâce à un fichier de configuration "yml, plusieurs container, donc de composer peut être un environnement de Cluster simulé sur cette machine à l'aide d'un fichier de configuration qui va dire « Lance un premier container et puis un deuxième avec telle ou telle propriété ». 
 
