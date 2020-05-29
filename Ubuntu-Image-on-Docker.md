@@ -13,3 +13,9 @@ si l’image n'existe pas cette commande permet de télécharger automatiquement
 * **Pour afficher les container actif** 
 
    `sudo docker ps`
+
+  ![](https://github.com/hebabaze/pic/blob/master/docker2.PNG)
+> OPTIONS
+       -a, --all[=false]
+           Show all containers (default shows just running)
+
