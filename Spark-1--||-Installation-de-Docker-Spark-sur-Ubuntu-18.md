@@ -6,7 +6,7 @@
 
 1.  J'ai récupéré ici avec « curl » une clé pour la signature des dépôts de Docker.
    
-       `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add –`
+       `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
  
 * Pour vérifier ma signature : 
 
@@ -24,10 +24,11 @@
    `sudo apt-get install docker-ce docker-ce-cli containerd.io`
 
 5. Démarrer la service et activer docker : 
-    
+   ``` 
     sudo service docker start
     service docker status
     sudo systemctl enable docker
+   ```
 6.  Afficher la version installer de Docker 
 
     `docker --version`
