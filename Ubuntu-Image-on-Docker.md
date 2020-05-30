@@ -15,7 +15,10 @@ si l’image n'existe pas cette commande permet de télécharger automatiquement
    `sudo docker ps`
 
   ![](https://github.com/hebabaze/pic/blob/master/docker2.PNG)
-> OPTIONS
-       -a, --all[=false]
-           Show all containers (default shows just running)
+|| Option -a, --all ,Show all containers (default shows just running)||
 
+* **Accéder au container ** 
+
+   `sudo docker run -it ubuntu bash`
+
+    || l'option -it permet d'allouer un terminal tty interactif||
