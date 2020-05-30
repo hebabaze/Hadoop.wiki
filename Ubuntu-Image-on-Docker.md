@@ -5,6 +5,7 @@ si l’image n'existe pas cette commande permet de télécharger automatiquement
    `sudo docker run -it ubuntu bash`
 
     ![](https://github.com/hebabaze/pic/blob/master/docker0.PNG)
+
 * **Pour afficher les images docker**
 
    `sudo docker image ls`
