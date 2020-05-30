@@ -9,7 +9,7 @@ si l’image n'existe pas cette commande permet de télécharger automatiquement
    `sudo docker image ls`
 
     ![](    https://github.com/hebabaze/pic/blob/master/docker1.PNG)
-
+1. 
 * **Pour afficher les container actif** 
 
    `sudo docker ps`
@@ -22,3 +22,13 @@ si l’image n'existe pas cette commande permet de télécharger automatiquement
    `sudo docker run -it ubuntu bash`
 
     || l'option -it permet d'allouer un terminal tty interactif||
+
+* ** Network  :**
+ 1. installer les outils réseaux de base (dans le cas ou ils sont absent)
+
+   `apt-get install net-tools`
+  
+ 2. affichage de table de routage : 
+   
+    `route `
+   la passerelle est l'interface créer par le docker 
