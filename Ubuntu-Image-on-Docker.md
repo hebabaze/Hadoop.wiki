@@ -4,14 +4,14 @@ si l’image n'existe pas cette commande permet de télécharger automatiquement
 
    `sudo docker run -it ubuntu bash`
 
-    ![](https://github.com/hebabaze/pic/blob/master/docker0.PNG)
+![](https://github.com/hebabaze/pic/blob/master/docker0.PNG)
 
 * **Pour afficher les images docker**
 
    `sudo docker image ls`
 
     ![](    https://github.com/hebabaze/pic/blob/master/docker1.PNG)
-* **Pour changer le nom de l'image docker : 
+* **Pour changer le nom de l'image docker :** 
    
    `sudo docker rename  magical_galileo ubuntux`
 
